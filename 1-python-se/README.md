@@ -135,7 +135,7 @@ Line by line (ringkas, jangan hafal):
 
 Cara jalannya **beda**:
 
-```cpp
+```bash
 g++ greet.cpp -o greet
 ./greet
 ```
@@ -223,7 +223,7 @@ Buat satu file Python dari nol dengan tangan, jalankan, lalu rusak dengan sengaj
 3. Jalankan dengan `python3 profil.py`. Pastikan output benar.
 4. Sekarang **sengaja rusak** dua kali, satu per satu:
     - salah ketik nama fungsi `print` (misal `prnt`),
-    - hapus satu tanda kutip pada sebuah string. Setiap kali, jalankan lagi dan **catat persis** pesan error-nya (baris terakhir + nomor baris yang ditunjuk) ke file catatan.md.
+    - hapus satu tanda kutip pada sebuah string. Setiap kali, jalankan lagi dan **catat persis** pesan error-nya (baris terakhir + nomor baris yang ditunjuk) ke file [catatan.md](../1-python-se/catatan.md).
 5. Kembalikan file ke versi yang benar.
 
 ***Hint (bukan jawaban):***

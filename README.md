@@ -13,4 +13,5 @@
 | 9 Performance + C++ | 42–47 | 10,5–12 |
 | 10–12 Pro + spesialisasi + hiring | 48–56 | 12–14 |
 
+Daftar isi:
 [1. Python & SE](./1-python-se/README.md)

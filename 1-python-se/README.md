@@ -28,8 +28,8 @@ Istilah-istilah yang akan kepakai:
 
 CPU itu cepat tapi “bodoh” dan sangat spesifik: dia hanya paham machine code. Manusia tidak bisa (dan tidak mau) menulis jutaan instruksi biner tangan. Jadi kita butuh dua hal:
 
-1. Bahasa yang bisa dibaca manusia (Python, C++, dll.) — supaya kita bisa berpikir.
-2. Penerjemah (compiler/interpreter) — supaya CPU bisa menjalankan apa yang kita maksud.
+1. Bahasa yang bisa dibaca manusia (Python, C++, dll.) —> supaya kita bisa berpikir.
+2. Penerjemah (compiler/interpreter) —> supaya CPU bisa menjalankan apa yang kita maksud.
 
 Tanpa lapisan ini, menulis software modern hampir mustahil. Trade-off-nya: setiap lapisan penerjemahan punya biaya (waktu, memori, perilaku yang kadang “tersembunyi”). Ini nanti penting sekali untuk track performance.
 
@@ -60,7 +60,7 @@ Python sering disebut “interpreted”, tapi yang terjadi sedikit lebih detail:
 
 Alur datanya: `source code (.py) -> CPython compile ke bytecode -> CPython VM eksekusi bytecode -> CPU menjalankan instruksi machine code dari runtime CPython`.
 
-**Kenapa “lebih lambat” sering terdengar?** Karena ada lapisan ekstra: setiap operasi Python melewati VM, pengecekan tipe saat jalan (*runtime*), dan manajemen memori otomatis. C++ yang sudah jadi machine code tidak punya lapisan ini. Tapi Python jauh lebih cepat untuk ditulis dan dibaca — itu trade-off yang nyata. (Nanti di Phase 9 kita **ukur**, bukan menebak.)
+**Kenapa “lebih lambat” sering terdengar?** Karena ada lapisan ekstra: setiap operasi Python melewati VM, pengecekan tipe saat jalan (*runtime*), dan manajemen memori otomatis. C++ yang sudah jadi machine code tidak punya lapisan ini. Tapi Python jauh lebih cepat untuk ditulis dan dibaca, itu trade-off yang nyata. (Nanti di Phase 9 kita **ukur**, bukan menebak.)
 
 ### Di mana memori terlibat (gambaran sederhana)
 
@@ -110,7 +110,7 @@ python3 greet.py
 
 Urutannya: shell menerima perintah → OS menjalankan `python3` → CPython baca `greet.py` → ubah ke bytecode → VM eksekusi baris 1, lalu baris 2, lalu baris 3 → terminal menampilkan `Halo, Berd` → process selesai, memori program dibebaskan.
 
-Satu hal penting: kalau kamu salah ketik, misalnya `pritn(message)`, Python tidak bisa menebak maksudmu. Dia akan berhenti dengan **error message** (pesan kesalahan). Error itu bukan hukuman — itu informasi. Belajar membaca error adalah skill inti.
+Satu hal penting: kalau kamu salah ketik, misalnya `pritn(message)`, Python tidak bisa menebak maksudmu. Dia akan berhenti dengan **error message** (pesan kesalahan). Error itu bukan hukuman, itu informasi. Belajar membaca error adalah skill inti.
 
 ### Contoh 2: kontras kecil dengan C++ (generic, hanya untuk mental model)
 
@@ -166,7 +166,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 - **Waktu developer vs waktu mesin**: Python hemat waktu manusia, kadang boros waktu mesin. Keputusan engineering yang baik adalah tahu kapan trade-off ini worth it.
 - **Uang**: tidak ada biaya untuk menjalankan Python lokal. Biaya muncul nanti saat pakai API model, cloud, atau GPU sewaan.
 
-# ringkasan dan glossary
+# Rangkuman dan glossary
 
 ## Definisi inti
 
@@ -176,7 +176,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 | Machine code | Instruksi biner yang langsung dimengerti CPU |
 | Bytecode | Instruksi tingkat-menengah (bukan machine code), dipakai VM Python |
 | Compiler | Menerjemahkan source → machine code **sebelum** jalan; hasil = executable |
-| Interpreter	Membaca source dan menjalankannya **saat itu** (via bytecode + VM) |
+| Interpreter | Membaca source dan menjalankannya **saat itu** (via bytecode + VM) |
 | VM (Python) | Program yang mengeksekusi bytecode; bukan VirtualBox | 
 | Process | Program yang sedang berjalan, punya ruang memori sendiri |
 | CPU | Chip yang mengeksekusi instruksi |
@@ -210,13 +210,14 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 
 **Trade-off besarnya:** Python menghemat waktu *manusia*, C++ menghemat waktu *mesin*. Engineer yang baik tahu kapan memilih yang mana — dan itu harus **diukur**, bukan ditebak.
 
-# Latihan kecil (1 tugas)
+# Latihan (tugas)
 
 ## Tugas: 
 
 Buat satu file Python dari nol dengan tangan, jalankan, lalu rusak dengan sengaja dan baca error-nya. Ini satu eksperimen: “siklus hidup sebuah program”.
 
-### Langkah:
+**Langkah:**
+
 1. Di WSL, buat folder kerja, misalnya `~/belajar/minggu1`.
 2. Di dalamnya, buat file `profil.py` **tanpa menyalin kode siapa pun**. Isinya (kamu tulis sendiri, sintaks sederhana): simpan nama kamu, kota kamu, dan angka (misalnya jumlah semester) ke tiga variabel berbeda; lalu gabungkan jadi satu kalimat; lalu tampilkan.
 3. Jalankan dengan `python3 profil.py`. Pastikan output benar.
@@ -225,7 +226,7 @@ Buat satu file Python dari nol dengan tangan, jalankan, lalu rusak dengan sengaj
     - hapus satu tanda kutip pada sebuah string. Setiap kali, jalankan lagi dan **catat persis** pesan error-nya (baris terakhir + nomor baris yang ditunjuk) ke file catatan.md.
 5. Kembalikan file ke versi yang benar.
 
-### Hint (bukan jawaban):
+***Hint (bukan jawaban):***
 
 - Bikin folder: `mkdir -p ~/belajar/minggu1`, lalu `cd` ke sana.
 - Editor paling sederhana di WSL: `nano nama_file.py` (simpan: Ctrl+O, Enter; keluar: Ctrl+X). Kalau mau VS Code, install ekstensi WSL dan buka lewat `code .`.

@@ -4,14 +4,11 @@
 
 **Program** adalah file teks yang berisi daftar instruksi untuk komputer. Itu saja. File `.py` yang kamu tulis bukan “makhluk hidup”, dia cuma teks, seperti catatan biasa, sampai ada sesuatu yang membacanya dan menjalankannya.
 
-**Analogi:** bayangkan resep masakan yang ditulis di kertas.
+> **Analogi:** bayangkan resep masakan yang ditulis di kertas.
 
 - Kertas + tulisan resep = **source code** (kode sumber: teks instruksi yang ditulis manusia).
-
 - Bahasa resep (Indonesia/Inggris) = **programming language** (bahasa pemrograman: aturan penulisan instruksi).
-
 - Koki yang membaca resep dan benar-benar memasak = sesuatu yang *mengeksekusi* instruksi.
-
 - Dapur (kompor, pisau, bahan) = hardware komputer.
 
 Masalahnya: komputer **tidak mengerti** teks Python. Komputer hanya mengerti instruksi yang sangat sederhana dalam bentuk angka biner. Jadi selalu ada “penerjemah” di tengah.
@@ -19,19 +16,12 @@ Masalahnya: komputer **tidak mengerti** teks Python. Komputer hanya mengerti ins
 Istilah-istilah yang akan kepakai:
 
 - **CPU** (*Central Processing Unit*): “otak” komputer, chip yang mengeksekusi instruksi satu per satu (sebenarnya sangat cepat dan bisa banyak trik, tapi intinya: eksekusi instruksi).
-
 - **Instruction** (instruksi): perintah paling kecil yang CPU pahami, misalnya “tambahkan dua angka ini”, “salin nilai ini”.
-
 - **Machine code**: instruksi dalam bentuk yang CPU langsung mengerti.
-
 - **Binary** (*biner*): representasi angka pakai hanya 0 dan 1. Semua data di komputer akhirnya jadi biner.
-
 - **RAM** (*Random Access Memory*, sering disebut “memory”): tempat penyimpanan **sementara** yang cepat, dipakai saat program sedang jalan. Kalau listrik mati / program selesai, isi RAM untuk program itu hilang. (Beda dengan disk/SSD yang menyimpan file secara permanen.)
-
 - **Compiler** (kompilator): program yang menerjemahkan source code menjadi machine code **sebelum** dijalankan, hasilnya file baru (biasanya executable/binary).
-
 - **Interpreter** (interpreter): program yang membaca source code dan menjalankannya langkah demi langkah (dengan bantuan proses penerjemahan internal).
-
 - **Terminal / shell / command line**: layar teks tempat kamu mengetik perintah ke sistem operasi. Di WSL Debian, ini biasanya `bash`.
 
 ## Kenapa ini ada? Masalah apa yang dipecahkan?
@@ -39,7 +29,6 @@ Istilah-istilah yang akan kepakai:
 CPU itu cepat tapi “bodoh” dan sangat spesifik: dia hanya paham machine code. Manusia tidak bisa (dan tidak mau) menulis jutaan instruksi biner tangan. Jadi kita butuh dua hal:
 
 1. Bahasa yang bisa dibaca manusia (Python, C++, dll.) — supaya kita bisa berpikir.
-
 2. Penerjemah (compiler/interpreter) — supaya CPU bisa menjalankan apa yang kita maksud.
 
 Tanpa lapisan ini, menulis software modern hampir mustahil. Trade-off-nya: setiap lapisan penerjemahan punya biaya (waktu, memori, perilaku yang kadang “tersembunyi”). Ini nanti penting sekali untuk track performance.
@@ -48,34 +37,25 @@ Tanpa lapisan ini, menulis software modern hampir mustahil. Trade-off-nya: setia
 
 Ada dua model besar. Saya jelaskan keduanya karena kamu akan pakai Python (interpreter) dan C++ (compiler).
 
-### Model A — Compiled (contoh: C, C++)
+### Model A: Compiled (contoh: C, C++)
 
 1. Kamu menulis `program.cpp` (teks).
-
 2. Kamu jalankan **compiler** (misalnya g++).
-
 3. Compiler membaca teks, mengecek aturan bahasa, lalu menghasilkan file **executable** berisi machine code.
-
 4. Kamu jalankan executable itu. CPU langsung mengeksekusi machine code-nya.
-
 5. Saat jalan, program dimuat ke **RAM** sebagai sebuah **process** (*process* = program yang sedang berjalan, punya ruang memori sendiri dan dikelola sistem operasi).
 
 Alur datanya: `source code (teks) -> compiler -> machine code (file binary) -> OS memuat ke RAM -> CPU eksekusi`.
 
-### Model B — Python (CPython, implementasi yang paling umum)
+### Model B: Python (CPython, implementasi yang paling umum)
 
 Python sering disebut “interpreted”, tapi yang terjadi sedikit lebih detail:
 
 1. Kamu menulis `hello.py` (teks).
-
 2. Kamu ketik `python hello.py` di terminal.
-
 3. Program bernama `python` (interpreter CPython) mulai jalan sebagai process.
-
 4. CPython membaca source code kamu dan mengubahnya menjadi **bytecode**. *Bytecode* = instruksi tingkat-menengah, bukan machine code CPU, tapi lebih rendah dari teks Python. (Kadang disimpan sebagai .pyc agar tidak diulang.)
-
 5. CPython punya **virtual machine** (VM). *Virtual machine* di sini bukan “komputer virtual” seperti VirtualBox; maksudnya: sebuah program yang bertindak seperti mesin khayalan yang paham bytecode Python.
-
 6. VM CPython mengeksekusi bytecode itu langkah demi langkah, dan VM inilah yang pada akhirnya memanggil instruksi machine code asli di CPU.
 
 Alur datanya: `source code (.py) -> CPython compile ke bytecode -> CPython VM eksekusi bytecode -> CPU menjalankan instruksi machine code dari runtime CPython`.
@@ -94,7 +74,7 @@ Kamu belum perlu paham detail (stack/heap/register) sekarang. Cukup pegang model
 
 ## Contoh konkret (line by line)
 
-### Contoh 1 — program Python kecil
+### Contoh 1: program Python kecil
 
 Bayangkan file bernama `greet.py` berisi 3 baris ini:
 
@@ -132,7 +112,7 @@ Urutannya: shell menerima perintah → OS menjalankan `python3` → CPython baca
 
 Satu hal penting: kalau kamu salah ketik, misalnya `pritn(message)`, Python tidak bisa menebak maksudmu. Dia akan berhenti dengan **error message** (pesan kesalahan). Error itu bukan hukuman — itu informasi. Belajar membaca error adalah skill inti.
 
-### Contoh 2 — kontras kecil dengan C++ (generic, hanya untuk mental model)
+### Contoh 2: kontras kecil dengan C++ (generic, hanya untuk mental model)
 
 File `greet.cpp` (konsep sama, bahasa beda):
 

@@ -14,4 +14,4 @@
 | 10–12 Pro + spesialisasi + hiring | 48–56 | 12–14 |
 
 Daftar isi:
-[1. Python & SE](./1-python-se/README.md)
+[1. Python & SE](./1-python-se/1.1-pendahuluan/README.md)

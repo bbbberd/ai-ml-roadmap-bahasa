@@ -1,6 +1,6 @@
 # Catatan
 
-## Kemungkinan error yang kamu dapat dari praktik Tugas 1
+## Latihan dari praktik Tugas 1
 
 ### Runtime Error (`NameError`)
 ```bash
@@ -60,11 +60,7 @@ Kenapa Python menolak? Karena `+` punya arti berbeda tergantung tipe:
 
 Kalau dicampur, Python **menolak menebak**. Ini keputusan desain yang bagus: lebih baik error jelas daripada diam-diam menghasilkan sesuatu yang kacau. (Contoh bahasa yang suka menebak: JavaScript, itu sumber bug legendaris, nanti kita bahas.)
 
-Jadi masalahnya ada di variabel yang berisi **angka**, yang kamu perlakukan sebagai teks. Tebak sendiri: di antara ketiga variabelmu, mana yang int?
+Jadi masalahnya ada di variabel yang berisi **angka**, yang kamu perlakukan sebagai teks. Tebak sendiri: di antara ketiga variabelmu, mana yang `int`?
 
-## Satu cek cepat
-
-Perhatikan potongannya terlihat terlipat jadi dua baris di terminal. Pastikan itu **hanya wrapping tampilan**, bukan kamu menekan Enter di tengah string. Kalau kamu benar-benar memecah string ke baris baru tanpa penutup kutip, errornya akan `SyntaxError`, bukan `TypeError`. Karena ini `TypeError`, kemungkinan besar cuma wrap, tapi pastikan.
-
-## Hint (level 1 — area saja)
+## Hint perbaikan membaca doc tanpa AI
 Ada **function bawaan Python** untuk mengubah sebuah nilai menjadi teks. Namanya ada di dokumentasi resmi, di bagian Built-in Functions. Cari di sana, ini juga latihan English-mu.

@@ -13,7 +13,7 @@ erumur " + str(umur))
 NameError: name 'prnt' is not defined. Did you mean: 'print'?
 ```
 
-### Syntax Error
+### Compile Error (`SyntaxError`)
 ```bash
 berd@Berd:~/ai-ml-project/phase-1$ python3 profil.py 
   File "/home/berd/ai-ml-project/phase-1/profil.py", line 5

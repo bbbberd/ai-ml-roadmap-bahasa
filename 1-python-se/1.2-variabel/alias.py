@@ -17,7 +17,7 @@ salinan_dangkal = bersarang.copy()
 salinan_dangkal[0].append("satu_baru")
 
 print("Isi bersarang:", bersarang)
-print("Isi ubahan(copy):", salinan_dangkal)
+print("Isi salinan_dangkal(copy):", salinan_dangkal)
 
 keranjang_baru = ["satu", "dua"]
 kedua_baru = keranjang_baru

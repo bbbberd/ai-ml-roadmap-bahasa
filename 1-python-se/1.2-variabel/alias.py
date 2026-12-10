@@ -54,6 +54,3 @@ print("Isi dict:", dicts)
 print("Isi dict_ketiga:", dict_ketiga)
 print("ID dict:", id(dicts))
 print("ID dict_ketiga:", id(dict_ketiga))
-
-
-

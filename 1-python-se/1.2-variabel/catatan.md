@@ -148,12 +148,6 @@ TypeError: unsupported operand type(s) for +=: 'dict' and 'dict'
 - Memperbaiki sampai benar, bukan berhenti di "hampir benar".
 - Commit kecil dengan pesan yang jelas.
 
-## Hal yang masih perlu diperbaiki (dari review mentor)
-
-- [ ] Label `print` harus cocok dengan variabel yang dicetak (`"Isi dict_baru:"` mencetak `kamus_kedua`).
-- [ ] Ganti nama `ubahan` → sesuatu yang menyatakan peran, misal `salinan_dangkal`.
-- [ ] Hapus baris kosong berlebih di akhir file (PEP 8: satu baris kosong di akhir).
-
 ## Pertanyaan terbuka
 
 - Kapan sebaiknya memilih mutate in place vs membuat object baru? (dibahas lagi di topik fungsi & performa)

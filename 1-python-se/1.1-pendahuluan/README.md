@@ -15,6 +15,8 @@ Masalahnya: komputer **tidak mengerti** teks Python. Komputer hanya mengerti ins
 
 Istilah-istilah yang akan kepakai:
 
+> **Koreksi dari Topik 2:** analogi "variabel = kotak berlabel" di bawah ini **tidak akurat untuk Python**. Di Python, nama adalah *label* yang menunjuk object, bukan kotak berisi nilai. Analogi "kotak" justru benar untuk C++. Baca [Topik 2](../1.2-variabel/README.md) sebelum memakai analogi ini untuk bernalar.
+
 - **CPU** (*Central Processing Unit*): “otak” komputer, chip yang mengeksekusi instruksi satu per satu (sebenarnya sangat cepat dan bisa banyak trik, tapi intinya: eksekusi instruksi).
 - **Instruction** (instruksi): perintah paling kecil yang CPU pahami, misalnya “tambahkan dua angka ini”, “salin nilai ini”.
 - **Machine code**: instruksi dalam bentuk yang CPU langsung mengerti.
@@ -96,7 +98,7 @@ Penjelasan baris per baris:
     - `"Halo, "` string lain.
     - `+` untuk string artinya **concatenation** (penggabungan teks).
     - Python mengambil nilai yang ditunjuk `name` (`"Berd"`), menggabungkannya dengan `"Halo, "`, menghasilkan `"Halo, Berd`.
-    - Hasil itu disimpang dengan nama `message`.
+    - Hasil itu disimpan dengan nama `message`.
 - **Baris 3:** `print(message)`
     - `print(...)` adalah **function** (fungsi): blok perintah yang bisa dipanggil. `print` adalah fungsi bawaan Python untuk menampilkan output.
     - `message` di dalam kurung adalah **argument** (argumen): nilai yang kamu berikan ke fungsi.
@@ -192,7 +194,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 
 ## Perbedaan kunci Python vs C++
 
-| --- | Python | C++ |
+| Aspek | Python | C++ |
 | --- | --- | --- |
 | Terjemahan | saat dijalankan | sebelum dijalankan |
 | Tipe data | dicek saat runtime | dinyatakan eksplisit, dicek compile| 
@@ -223,7 +225,7 @@ Buat satu file Python dari nol dengan tangan, jalankan, lalu rusak dengan sengaj
 3. Jalankan dengan `python3 profil.py`. Pastikan output benar.
 4. Sekarang **sengaja rusak** dua kali, satu per satu:
     - salah ketik nama fungsi `print` (misal `prnt`),
-    - hapus satu tanda kutip pada sebuah string. Setiap kali, jalankan lagi dan **catat persis** pesan error-nya (baris terakhir + nomor baris yang ditunjuk) ke file [catatan.md](../1.1-pendahuluan/catatan.md).
+    - hapus satu tanda kutip pada sebuah string. Setiap kali, jalankan lagi dan **catat persis** pesan error-nya (baris terakhir + nomor baris yang ditunjuk) ke file [catatan.md](./catatan.md).
 5. Kembalikan file ke versi yang benar.
 
 ***Hint (bukan jawaban):***

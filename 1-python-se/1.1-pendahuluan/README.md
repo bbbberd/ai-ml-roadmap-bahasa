@@ -148,7 +148,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 
 **Kapan ini “gagal” / bikin bingung pemula:**
 
-- Mengira file `.py` adalah program yang “jalan sendiri”. Bukan — yang jalan adalah interpreter Python.
+- Mengira file `.py` adalah program yang “jalan sendiri”. Bukan, yang jalan adalah interpreter Python.
 - Bingung antara “menyimpan file” dan “menjalankan file”. Menyimpan hanya mengubah teks di disk.
 - Tidak membaca error message, langsung panik atau menebak. (Kebiasaan buruk yang mahal.)
 - Mencampur environment: menjalankan `python` yang berbeda dari yang kamu kira (nanti penting saat virtual environment).
@@ -202,7 +202,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 | Cocok untuk | glue code, web, AI app | performance, sistem, inference |
 
 **Yang wajib diingat**
-1. File `.py` bukan program yang jalan sendiri — yang jalan adalah interpreter.
+1. File `.py` bukan program yang jalan sendiri, yang jalan adalah interpreter.
 2. Menyimpan file ≠ menjalankan file.
 3. Error message = informasi, bukan hukuman. Selalu baca baris terakhir dulu, lalu nomor barisnya.
 4. RAM = sementara; disk = permanen.

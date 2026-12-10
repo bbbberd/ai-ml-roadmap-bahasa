@@ -44,7 +44,7 @@ kedua.append("empat")
 | `keranjang` tidak berubah | tetap 3 item | ✅ |
 | `kedua` bertambah | 4 item | ✅ |
 
-**Kesimpulan:** `.copy()` membuat object list **baru** (shallow). Append pada salinan tidak menyentuh aslinya — karena isinya string (immutable).
+**Kesimpulan:** `.copy()` membuat object list **baru** (shallow). Append pada salinan tidak menyentuh aslinya, karena isinya string (immutable).
 
 ---
 
@@ -105,7 +105,7 @@ kedua_barulagi = kedua_barulagi + ["enam"]
 
 1. **Tidak terlihat efeknya ≠ tidak terjadi mutasi.** `+=` tetap memutasi; kebetulan tidak ada nama lain yang menunjuk object itu.
 2. **Tes yang tidak bisa gagal bukan tes.** Kalau hasilnya sama saja mau kode benar atau salah, desainnya salah.
-3. **Satu nama, satu peran.** Jangan pakai ulang nama untuk arti berbeda dalam satu alur — penalaran sendiri jadi kabur.
+3. **Satu nama, satu peran.** Jangan pakai ulang nama untuk arti berbeda dalam satu alur, penalaran sendiri jadi kabur.
 4. Sebelum menguji aliasing, pastikan **tidak ada `.copy()`** di antara kedua nama.
 
 ---
@@ -158,4 +158,4 @@ TypeError: unsupported operand type(s) for +=: 'dict' and 'dict'
 
 ## Berikutnya
 
-Topik 1.3 — control flow & functions (`if`, `for`, `while`, `def`, scope, dan jebakan default argument mutable).
+Topik 1.3: control flow & functions (`if`, `for`, `while`, `def`, scope, dan jebakan default argument mutable).

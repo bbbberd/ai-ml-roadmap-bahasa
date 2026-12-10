@@ -3,7 +3,7 @@
 > **Prasyarat:** Topik 1 (apa yang terjadi saat program Python dijalankan).
 > **Kode latihan:** [`alias.py`](./alias.py) · **Catatan pribadi:** [`catatan.md`](./catatan.md)
 
-**Tujuan topik ini:** setelah selesai, kamu bisa menjawab dengan yakin — "kalau saya menulis `b = a`, apakah `a` dan `b` menunjuk data yang sama?" — dan tahu kapan jawabannya menyebabkan bug.
+**Tujuan topik ini:** setelah selesai, kamu bisa menjawab dengan yakin, "kalau saya menulis `b = a`, apakah `a` dan `b` menunjuk data yang sama?", dan tahu kapan jawabannya menyebabkan bug.
 
 ---
 
@@ -11,7 +11,7 @@
 
 Waktu Topik 1 saya bilang "variabel itu seperti kotak berlabel". Di Python, itu **menyesatkan**. Analogi itu benar untuk C++, tapi salah untuk Python.
 
-> **Analogi yang lebih akurat:** bayangkan gudang besar berisi banyak **objek** (barang). Setiap objek menempati ruang dan punya nomor alamat. **Nama variabel** bukan kotak — nama itu **label kertas** yang kamu tempelkan ke sebuah objek. Kamu bisa menempel banyak label di satu objek, dan bisa memindahkan label ke objek lain.
+> **Analogi yang lebih akurat:** bayangkan gudang besar berisi banyak **objek** (barang). Setiap objek menempati ruang dan punya nomor alamat. **Nama variabel** bukan kotak, nama itu **label kertas** yang kamu tempelkan ke sebuah objek. Kamu bisa menempel banyak label di satu objek, dan bisa memindahkan label ke objek lain.
 
 Istilah yang perlu dipegang:
 
@@ -33,9 +33,9 @@ Istilah yang perlu dipegang:
 
 Bayangkan assignment **menyalin** isi. Kalau kamu punya list 10 juta angka (±80 MB) lalu menulis `b = a`, Python harus menyalin 80 MB setiap kali. Itu lambat, boros memory, dan hampir selalu tidak kamu butuhkan.
 
-Dengan model **reference**, `b = a` hanya menyalin satu alamat (biasanya 8 byte). Murah. Model ini juga membuat fungsi bisa menerima data besar tanpa menyalinnya — krusial untuk AI/ML, di mana array, tensor, dan model weights bisa berukuran gigabyte.
+Dengan model **reference**, `b = a` hanya menyalin satu alamat (biasanya 8 byte). Murah. Model ini juga membuat fungsi bisa menerima data besar tanpa menyalinnya, krusial untuk AI/ML, di mana array, tensor, dan model weights bisa berukuran gigabyte.
 
-Harganya: kalau dua nama menunjuk object yang sama dan satu **mengubah** object itu, perubahan terlihat dari nama lain. Ini sumber bug yang sangat umum — dan alasan topik ini diajarkan sekarang.
+Harganya: kalau dua nama menunjuk object yang sama dan satu **mengubah** object itu, perubahan terlihat dari nama lain. Ini sumber bug yang sangat umum, dan alasan topik ini diajarkan sekarang.
 
 ---
 
@@ -45,14 +45,14 @@ Harganya: kalau dua nama menunjuk object yang sama dan satu **mengubah** object 
 
 Setiap object Python diawali header berisi:
 
-1. **Reference count** — berapa banyak nama/reference yang menunjuk object ini.
-2. **Pointer ke type** — object ini bertipe apa.
+1. **Reference count**: berapa banyak nama/reference yang menunjuk object ini.
+2. **Pointer ke type**: object ini bertipe apa.
 
 Setelah header, baru datanya.
 
 ### `a = [1, 2, 3]`
 
-1. Python membuat object list baru di **heap** — area memory untuk data yang hidupnya tidak terikat urutan pemanggilan fungsi. (Lawannya **stack**, dibahas di C++ nanti.)
+1. Python membuat object list baru di **heap**: area memory untuk data yang hidupnya tidak terikat urutan pemanggilan fungsi. (Lawannya **stack**, dibahas di C++ nanti.)
 2. Nama `a` di namespace diikat ke object itu. Reference count = 1.
 3. **Yang disimpan di `a` hanyalah alamat object**, bukan isi list-nya.
 
@@ -71,7 +71,7 @@ Ada mekanisme tambahan, **garbage collector**, untuk object yang saling menunjuk
 
 | Alat | Fungsi |
 |---|---|
-| `id(x)` | Identity object — praktis alamatnya. Dua nama dengan `id` sama = object yang sama. |
+| `id(x)` | Identity object, praktis alamatnya. Dua nama dengan `id` sama = object yang sama. |
 | `type(x)` | Tipe object. |
 | `x is y` | **Identitas**: apakah menunjuk object yang sama? |
 | `x == y` | **Kesamaan nilai**: apakah isinya sama? |
@@ -187,7 +187,7 @@ print(s, t)   # abc ab
 - **Baris 1:** object `str "ab"` dibuat; `s` menunjuk ke sana.
 - **Baris 2:** `t` menunjuk object yang sama. refcount = 2.
 - **Baris 3:** `s + "c"` **membuat object str baru** `"abc"`. Lalu `s` **di-rebind** ke object baru itu. Object `"ab"` refcount turun ke 1 (masih dipegang `t`).
-- **Baris 4:** `abc ab` — `s` dan `t` sekarang menunjuk object berbeda.
+- **Baris 4:** `abc ab`. `s` dan `t` sekarang menunjuk object berbeda.
 
 Poin kunci: **assignment tidak pernah mengubah object lama. Dia memindahkan label.**
 
@@ -234,13 +234,13 @@ Mutasi tetap terjadi pada object yang sama, walaupun tidak ada "saksi" lain yang
 
 ## Mini-topik: `dict`
 
-`dict` (dictionary) adalah kumpulan pasangan **key → value**. Analogi: kamus — kamu mencari berdasarkan **kata** (key), bukan urutan halaman.
+`dict` (dictionary) adalah kumpulan pasangan **key → value**. Analogi: kamus, kamu mencari berdasarkan **kata** (key), bukan urutan halaman.
 
 ```python
 mahasiswa = {"nama": "Berd", "kota": "Jogja", "umur": 28}
 ```
 
-- **Key** harus **hashable** — praktisnya immutable (`str`, `int`, `tuple`). Tidak bisa `list`.
+- **Key** harus **hashable**, praktisnya immutable (`str`, `int`, `tuple`). Tidak bisa `list`.
 - **Value** bisa apa saja: string, angka, list, bahkan dict lain.
 
 **Kenapa ada:** untuk data yang diakses berdasarkan *label*, bukan posisi. List harus dicari satu per satu; dict bisa langsung menuju key-nya. Secara kasar, waktu aksesnya **tidak tumbuh** seiring jumlah data (istilah formal nanti: O(1)) karena di balik layar dict adalah **hash table**.
@@ -249,8 +249,8 @@ mahasiswa = {"nama": "Berd", "kota": "Jogja", "umur": 28}
 
 | Kebutuhan | Cara |
 |---|---|
-| Baca nilai | `d["nama"]` — key tidak ada → `KeyError` |
-| Baca aman | `d.get("nama", default)` — tidak error |
+| Baca nilai | `d["nama"]`: key tidak ada → `KeyError` |
+| Baca aman | `d.get("nama", default)`: tidak error |
 | Tambah/ubah | `d["baru"] = 1` |
 | Cek key | `"nama" in d` (mengecek **key**, bukan value) |
 | Hapus | `del d["nama"]` |
@@ -275,7 +275,7 @@ Perhatikan polanya, sama seperti `+=` vs `+`:
 
 1. **Fungsi yang memutasi argumennya.** Di Python tidak ada "pass by value". Kalau kamu mengirim list ke fungsi dan fungsi itu `append`/`sort`/mengubah elemen, **caller ikut kena**.
    - Aturan praktis: fungsi sebaiknya tidak memutasi input kecuali namanya/janji-nya jelas. Perhatikan pola penamaan Python: `sort` (mutate) vs `sorted` (baru).
-2. **Default argument mutable** — `def f(x, hasil=[])`. Bug klasik; dibahas tuntas di topik functions. Untuk sekarang: **jangan pakai list/dict sebagai default**.
+2. **Default argument mutable**, `def f(x, hasil=[])`. Bug klasik; dibahas tuntas di topik functions. Untuk sekarang: **jangan pakai list/dict sebagai default**.
 3. **Shared config/state.** Dua bagian program memegang "config yang sama"; satu mengubahnya, yang lain rusak tanpa sebab jelas.
 4. **Konkurensi.** Dua thread memutasi object yang sama tanpa sinkronisasi = **race condition** (hasil bergantung timing). Dibahas di Phase 8–9.
 
@@ -290,7 +290,7 @@ Perhatikan polanya, sama seperti `+=` vs `+`:
 
 | Aspek | Konsekuensi |
 |---|---|
-| **Memory** | Reference murah (±8 byte), tapi object tetap butuh memory. 1 juta `int` Python bukan 4 MB seperti C++ — tiap `int` adalah object penuh dengan header. Ini sebabnya NumPy ada: menyimpan angka dalam blok memory kontinu tanpa header per elemen. (Phase 3.) |
+| **Memory** | Reference murah (±8 byte), tapi object tetap butuh memory. 1 juta `int` Python bukan 4 MB seperti C++, tiap `int` adalah object penuh dengan header. Ini sebabnya NumPy ada: menyimpan angka dalam blok memory kontinu tanpa header per elemen. (Phase 3.) |
 | **Waktu** | Shallow copy O(n) terhadap jumlah elemen; deepcopy jauh lebih mahal (rekursif + lookup). Mutate in place menghindari alokasi, tapi memicu aliasing bug. |
 | **GC pressure** | Banyak membuat object baru (`s = s + x` di loop) → banyak alokasi + dealokasi → lebih lambat, memory lebih terfragmentasi. Ini alasan nyata `"".join(list)` lebih cepat daripada `+=` berulang di loop. |
 

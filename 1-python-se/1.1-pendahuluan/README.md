@@ -30,8 +30,8 @@ Istilah-istilah yang akan kepakai:
 
 CPU itu cepat tapi “bodoh” dan sangat spesifik: dia hanya paham machine code. Manusia tidak bisa (dan tidak mau) menulis jutaan instruksi biner tangan. Jadi kita butuh dua hal:
 
-1. Bahasa yang bisa dibaca manusia (Python, C++, dll.) —> supaya kita bisa berpikir.
-2. Penerjemah (compiler/interpreter) —> supaya CPU bisa menjalankan apa yang kita maksud.
+1. Bahasa yang bisa dibaca manusia (Python, C++, dll.) -> supaya kita bisa berpikir.
+2. Penerjemah (compiler/interpreter) -> supaya CPU bisa menjalankan apa yang kita maksud.
 
 Tanpa lapisan ini, menulis software modern hampir mustahil. Trade-off-nya: setiap lapisan penerjemahan punya biaya (waktu, memori, perilaku yang kadang “tersembunyi”). Ini nanti penting sekali untuk track performance.
 
@@ -210,7 +210,7 @@ Baris pertama: compiler menerjemahkan source code jadi executable bernama `greet
 4. RAM = sementara; disk = permanen.
 5. Di WSL, simpan project di `/home/...`, **bukan** `/mnt/c/...` (lebih lambat).
 
-**Trade-off besarnya:** Python menghemat waktu *manusia*, C++ menghemat waktu *mesin*. Engineer yang baik tahu kapan memilih yang mana — dan itu harus **diukur**, bukan ditebak.
+**Trade-off besarnya:** Python menghemat waktu *manusia*, C++ menghemat waktu *mesin*. Engineer yang baik tahu kapan memilih yang mana, dan itu harus **diukur**, bukan ditebak.
 
 # Latihan (tugas)
 
@@ -233,4 +233,4 @@ Buat satu file Python dari nol dengan tangan, jalankan, lalu rusak dengan sengaj
 - Bikin folder: `mkdir -p ~/belajar/minggu1`, lalu `cd` ke sana.
 - Editor paling sederhana di WSL: `nano nama_file.py` (simpan: Ctrl+O, Enter; keluar: Ctrl+X). Kalau mau VS Code, install ekstensi WSL dan buka lewat `code .`.
 - Kalau `python3` tidak ada, cek `python3 --version` dulu.
-- Untuk menggabungkan teks dengan angka, kamu mungkin perlu mengubah angka jadi teks dulu — cari di dokumentasi Python (ingat: ini latihan English thread juga). 
+- Untuk menggabungkan teks dengan angka, kamu mungkin perlu mengubah angka jadi teks dulu, cari di dokumentasi Python (ingat: ini latihan English thread juga). 

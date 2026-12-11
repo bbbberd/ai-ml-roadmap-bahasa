@@ -48,7 +48,7 @@ TypeError: can only concatenate str (not "int") to str
 - **SyntaxError** = ada pelanggaran aturan penulisan bahasa. Program belum dijalankan sama sekali. Baris terakhirnya literally `SyntaxError: ....`
 - **TypeError** = penulisan sudah valid, program sudah berjalan sampai baris 5, lalu operasi di baris itu tidak masuk akal untuk tipe datanya.
 
-**Baca baris terakhir dulu** (itu jenis errornya), lalu nomor barisnya, lalu baru kodenya. Itu urutan yang benar. Perhatikan juga: karena ini TypeError, artinya **baris 1–4 sudah jalan normal**. Itu bukti file-mu valid secara penulisan.
+**Baca baris terakhir dulu** (itu jenis errornya), lalu nomor barisnya, lalu baru kodenya. Itu urutan yang benar. Perhatikan juga: karena ini TypeError, artinya **baris 1-4 sudah jalan normal**. Itu bukti file-mu valid secara penulisan.
 
 ## Apa yang sebenarnya salah
 

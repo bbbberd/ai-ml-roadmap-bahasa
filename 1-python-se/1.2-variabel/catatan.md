@@ -1,4 +1,4 @@
-# Catatan — 1.2 Objects, references & mutability
+# Catatan: 1.2 Objects, references & mutability
 
 > Ditulis ulang oleh mentor dari log sesi (prediksi & hasil diambil dari percakapan asli).
 > Silakan koreksi/tambah sendiri, ini catatanmu, bukan catatan saya.

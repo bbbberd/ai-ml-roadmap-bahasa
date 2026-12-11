@@ -96,7 +96,7 @@ Ini **detail implementasi**, bukan jaminan bahasa. Jangan pernah menulis logika 
 | `x += y` | membuat object **baru** | **mengubah in place** (list: seperti `extend`) |
 | Efek ke alias | alias tidak berubah | alias **ikut berubah** |
 
-Kenapa `+=` berbeda? Karena `+=` mencoba memanggil method **`__iadd__`** (dunder method — method khusus yang dipanggil Python saat kamu memakai operator).
+Kenapa `+=` berbeda? Karena `+=` mencoba memanggil method **`__iadd__`** (dunder method, yaitu method khusus yang dipanggil Python saat kamu memakai operator).
 
 - `list` punya `__iadd__` → mutate in place.
 - `str`, `tuple`, `int` tidak punya → Python jatuh ke `__add__` → membuat object baru, lalu rebind.
@@ -277,7 +277,7 @@ Perhatikan polanya, sama seperti `+=` vs `+`:
    - Aturan praktis: fungsi sebaiknya tidak memutasi input kecuali namanya/janji-nya jelas. Perhatikan pola penamaan Python: `sort` (mutate) vs `sorted` (baru).
 2. **Default argument mutable**, `def f(x, hasil=[])`. Bug klasik; dibahas tuntas di topik functions. Untuk sekarang: **jangan pakai list/dict sebagai default**.
 3. **Shared config/state.** Dua bagian program memegang "config yang sama"; satu mengubahnya, yang lain rusak tanpa sebab jelas.
-4. **Konkurensi.** Dua thread memutasi object yang sama tanpa sinkronisasi = **race condition** (hasil bergantung timing). Dibahas di Phase 8–9.
+4. **Konkurensi.** Dua thread memutasi object yang sama tanpa sinkronisasi = **race condition** (hasil bergantung timing). Dibahas di Phase 8-9.
 
 ### Cara mengevaluasi / debug
 
@@ -340,7 +340,7 @@ Perhatikan polanya, sama seperti `+=` vs `+`:
 3. Buat salinan lewat `.copy()`, tambahkan item ke salinan. Prediksi: apa isi keduanya?
 4. Buat list bersarang, salin dengan `.copy()`, ubah **isi list dalam** lewat salinan. Prediksi: apakah list asli ikut berubah?
 5. Uji `+=` vs `+` pada list yang punya alias. **Penting:** alias harus dibuat tanpa `.copy()` di antaranya, dan jangan pakai ulang nama dari langkah sebelumnya. Kalau tidak, tesnya tidak menguji apa pun.
-6. Buat `dict`, coba `+=`, catat error persisnya. Lalu uji `update()`, `|=`, dan `|` — buktikan mana yang memutasi dan mana yang membuat object baru (pakai `id()` dan tangkap hasil `|` ke nama baru).
+6. Buat `dict`, coba `+=`, catat error persisnya. Lalu uji `update()`, `|=`, dan `|`, lalu buktikan mana yang memutasi dan mana yang membuat object baru (pakai `id()` dan tangkap hasil `|` ke nama baru).
 
 **Hint:**
 

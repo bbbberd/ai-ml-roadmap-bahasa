@@ -27,6 +27,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 | 1.2 | Variabel, objects, references, mutability, `dict` | [README](./1-python-se/1.2-variabel/README.md) | [`alias.py`](./1-python-se/1.2-variabel/alias.py) |
 | 1.3 | Control flow | [README](./1-python-se/1.3-kontrol-alur/README.md) | [`nilai.py`](./1-python-se/1.3-kontrol-alur/nilai.py) |
 | 1.4 | Functions | [README](./1-python-se/1.4-fungsi/README.md) | [`nilai_fungsi.py`](./1-python-se/1.4-fungsi/nilai_fungsi.py), [`default_arg.py`](./1-python-se/1.4-fungsi/default_arg.py) |
+| 1.5 | Struktur data: list, tuple, set, dict | [README](./1-python-se/1.5-struktur-data/README.md) | - |
 
 ---
 
@@ -36,7 +37,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 - [x] 1.2 Variabel & objects: nama, reference, mutability, `dict`
 - [x] 1.3 Control flow: `if`, `for`, `while`, truthiness
 - [x] 1.4 Functions: `def`, `return`, scope, default argument
-- [ ] 1.5 Struktur data: list, tuple, set, dict lanjutan
+- [x] 1.5 Struktur data: list, tuple, set, dict lanjutan
 - [ ] 1.6 Error handling
 - [ ] 1.7 OOP
 - [ ] 1.8 Testing & Git workflow

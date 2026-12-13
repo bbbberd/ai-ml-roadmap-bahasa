@@ -29,6 +29,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 | 1.4 | Functions | [README](./1-python-se/1.4-fungsi/README.md) | [`nilai_fungsi.py`](./1-python-se/1.4-fungsi/nilai_fungsi.py), [`default_arg.py`](./1-python-se/1.4-fungsi/default_arg.py) |
 | 1.5 | Struktur data: list, tuple, set, dict | [README](./1-python-se/1.5-struktur-data/README.md) | - |
 | 1.6 | Error handling | [README](./1-python-se/1.6-error-handling/README.md) | [`tes.py`](./1-python-se/1.6-error-handling/tes.py) |
+| 1.7 | OOP: class, inheritance, composition, dunder | [README](./1-python-se/1.7-oop/README.md) | [`siswa.py`](./1-python-se/1.7-oop/1.7a/siswa.py), [`latihan.py`](./1-python-se/1.7-oop/1.7b/latihan/latihan.py) |
 
 ---
 
@@ -40,7 +41,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 - [x] 1.4 Functions: `def`, `return`, scope, default argument
 - [x] 1.5 Struktur data: list, tuple, set, dict lanjutan
 - [x] 1.6 Error handling
-- [ ] 1.7 OOP
+- [x] 1.7 OOP: class, inheritance, composition, dunder
 - [ ] 1.8 Testing & Git workflow
 - [ ] 1.9 Command line & environment: venv, pip, packaging
 

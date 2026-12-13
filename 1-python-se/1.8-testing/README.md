@@ -1,18 +1,13 @@
-# Topik 1.8a: Testing dengan `assert` dan `unittest`
+# Topik 1.8: Testing dengan `assert` dan `unittest`
 
 **Tujuan:** menulis test otomatis yang cepat, isolated, dan bisa dipercaya.
 
 **Prasyarat:** Topik 1.1 sampai 1.7.
 **Kode:** [`kalkulator.py`](./kalkulator.py), [`test_kalkulator.py`](./test_kalkulator.py), [`latihan/`](./latihan/)
 
-Topik 1.8 punya dua bagian:
+Materi ini memakai `unittest` bawaan Python. `pip` dan `venv` baru dibahas di 1.10, jadi belum perlu install apa pun. Setelah environment siap, pytest bisa dipakai sebagai alternatif yang lebih ringkas.
 
-| Bagian | Isi |
-|---|---|
-| 1.8a | testing dengan `assert` dan `unittest` |
-| 1.8b | Git workflow |
-
-Materi ini memakai `unittest` bawaan Python. `pip` dan `venv` baru dibahas di 1.9, jadi belum perlu install apa pun. Setelah environment siap, pytest bisa dipakai sebagai alternatif yang lebih ringkas.
+Git workflow tidak dibahas di sini. Topik itu menjadi 1.9.
 
 ---
 
@@ -249,7 +244,7 @@ Ran 18 tests in 0.001s
 OK
 ```
 
-Topik package dan `__init__.py` dibahas di 1.9.
+Topik package dan `__init__.py` dibahas di 1.10.
 
 ---
 

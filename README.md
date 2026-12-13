@@ -30,6 +30,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 | 1.5 | Struktur data: list, tuple, set, dict | [README](./1-python-se/1.5-struktur-data/README.md) | - |
 | 1.6 | Error handling | [README](./1-python-se/1.6-error-handling/README.md) | [`tes.py`](./1-python-se/1.6-error-handling/tes.py) |
 | 1.7 | OOP: class, inheritance, composition, dunder | [README](./1-python-se/1.7-oop/README.md) | [`siswa.py`](./1-python-se/1.7-oop/1.7a/siswa.py), [`latihan.py`](./1-python-se/1.7-oop/1.7b/latihan/latihan.py) |
+| 1.8a | Testing dengan `assert` dan `unittest` | [README](./1-python-se/1.8-testing/README.md) | [`kalkulator.py`](./1-python-se/1.8-testing/kalkulator.py), [`test_kalkulator.py`](./1-python-se/1.8-testing/test_kalkulator.py), [`test_latihan.py`](./1-python-se/1.8-testing/latihan/test_latihan.py) |
 
 ---
 
@@ -42,7 +43,8 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 - [x] 1.5 Struktur data: list, tuple, set, dict lanjutan
 - [x] 1.6 Error handling
 - [x] 1.7 OOP: class, inheritance, composition, dunder
-- [ ] 1.8 Testing & Git workflow
+- [x] 1.8a Testing
+- [ ] 1.8b Git workflow
 - [ ] 1.9 Command line & environment: venv, pip, packaging
 
 ---

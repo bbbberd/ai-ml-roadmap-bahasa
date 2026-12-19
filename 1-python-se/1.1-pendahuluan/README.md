@@ -1,5 +1,7 @@
 # Topik 1.1: Apa yang terjadi saat program Python dijalankan
 
+**Navigasi:** [<< Previous: Roadmap](../../README.md) | [Daftar isi](../../README.md) | [Next: 1.2 Names & objects >>](../1.2-variabel/README.md)
+
 **Tujuan:** paham bahwa yang menjalankan kodemu adalah interpreter, bukan file `.py` itu sendiri.
 
 **Prasyarat:** tidak ada.
@@ -212,3 +214,7 @@ Hint: `mkdir -p ~/belajar/minggu1`, editor `nano`, cek `python3 --version`. Untu
 - <https://docs.python.org/3/tutorial/interpreter.html>
 - <https://docs.python.org/3/glossary.html#term-bytecode>
 - <https://docs.python.org/3/reference/executionmodel.html>
+
+---
+
+**Navigasi:** [<< Previous: Roadmap](../../README.md) | [Daftar isi](../../README.md) | [Next: 1.2 Names & objects >>](../1.2-variabel/README.md)

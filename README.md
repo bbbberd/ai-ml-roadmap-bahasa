@@ -1,5 +1,7 @@
 # ROADMAP
 
+**Navigasi:** [Next: 1.1 Pendahuluan >>](./1-python-se/1.1-pendahuluan/README.md)
+
 | Phase | Minggu | Bulan |
 | --- | --- | --- |
 | 1 Python & SE | 1-7 | 1-1,5 |
@@ -32,6 +34,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 | 1.7 | OOP: class, inheritance, composition, dunder | [README](./1-python-se/1.7-oop/README.md) | [`siswa.py`](./1-python-se/1.7-oop/1.7a/siswa.py), [`latihan.py`](./1-python-se/1.7-oop/1.7b/latihan/latihan.py) |
 | 1.8 | Testing dengan `assert` dan `unittest` | [README](./1-python-se/1.8-testing/README.md) | [`kalkulator.py`](./1-python-se/1.8-testing/kalkulator.py), [`test_kalkulator.py`](./1-python-se/1.8-testing/test_kalkulator.py), [`test_latihan.py`](./1-python-se/1.8-testing/latihan/test_latihan.py) |
 | 1.9 | Git workflow | [README](./1-python-se/1.9-git-workflow/README.md) | - |
+| 1.10 | Command line & environment | [README](./1-python-se/1.10-command-line/README.md) | - |
 
 ---
 
@@ -46,7 +49,8 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 - [x] 1.7 OOP: class, inheritance, composition, dunder
 - [x] 1.8 Testing
 - [x] 1.9 Git workflow
-- [ ] 1.10 Command line & environment: venv, pip, packaging
+- [x] 1.10 Command line & environment
+- [ ] 1.11 Venv, pip, packaging
 
 ---
 
@@ -57,3 +61,7 @@ Target realistis: mulai coba melamar serius di bulan 12-13, saat portfolio utama
 - Tes yang tidak bisa gagal bukan tes.
 - Ukur, jangan menebak, untuk klaim performa.
 - Satu topik selesai = paham, contoh diketik, catatan ditulis, commit.
+
+---
+
+**Navigasi:** [Next: 1.1 Pendahuluan >>](./1-python-se/1.1-pendahuluan/README.md)

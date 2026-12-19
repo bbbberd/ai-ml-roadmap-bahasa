@@ -1,5 +1,7 @@
 # Topik 1.4: Functions
 
+**Navigasi:** [<< Previous: 1.3 Control flow](../1.3-kontrol-alur/README.md) | [Daftar isi](../../README.md) | [Next: 1.5 Struktur data >>](../1.5-struktur-data/README.md)
+
 **Tujuan:** membungkus logika supaya bisa dipakai ulang, diberi nama, dan diuji.
 
 **Prasyarat:** Topik 1.3.
@@ -261,9 +263,42 @@ Kalau sebuah nama di-assign di mana pun di dalam fungsi, Python menganggapnya lo
 - Generator hemat memory karena tidak membuat list, tapi datanya hanya bisa dibaca sekali.
 - Dua kali iterasi data (misal `ada_yang_dinilai` lalu `cari_gagal_pertama`) berarti dua pass. Untuk data kecil tidak masalah. Ukur kalau data besar.
 
+## 8. Ringkasan
+
+| Kebutuhan | Pilih | Alasan |
+|---|---|---|
+| Aturan dipakai berulang | fungsi | hidup di satu tempat, diberi nama |
+| Kirim hasil ke pemanggil | `return` | bisa diolah dan diuji |
+| Tampil ke terminal | `print` di pemanggil | fungsi logika tetap bisa dipakai ulang |
+| Parameter opsional | default argument | dipakai kalau argument tidak dikirim |
+| Default berupa list atau dict | `None` + buat di dalam | cegah state bocor antar panggilan |
+| Cek ada satu yang memenuhi | `any(generator)` | short-circuit di temuan pertama |
+| Cek semua harus memenuhi | `all(generator)` | short-circuit di kegagalan pertama |
+| Cari nama yang bukan lokal | urutan LEGB | Local, Enclosing, Global, Built-in |
+| Lacak error | call stack | traceback adalah foto frame saat error |
+| Fungsi melakukan banyak hal | pecah jadi beberapa fungsi | lebih mudah diberi nama dan diuji |
+
+Glossary singkat:
+
+| Istilah | Arti |
+|---|---|
+| **Parameter** | Nama input di definisi fungsi |
+| **Argument** | Nilai yang dikirim saat pemanggilan |
+| **Docstring** | Teks kontrak fungsi, bisa dibaca lewat `help()` |
+| **Pure function** | Tidak mengubah state luar, hasil hanya bergantung input |
+| **Side effect** | Perubahan state di luar fungsi, misalnya memutasi argument |
+| **Early return** | Keluar lebih awal supaya tidak perlu `elif` atau flag |
+| **Frame** | Tempat variabel lokal untuk satu pemanggilan fungsi |
+| **Generator expression** | Menghasilkan nilai satu per satu tanpa membuat list |
+| **LEGB** | Urutan pencarian nama: Local, Enclosing, Global, Built-in |
+
+Pemanggilan fungsi punya overhead kecil. Tidak terasa di kode aplikasi, terasa di loop panas.
+
 ---
 
-## 8. Latihan (opsional)
+---
+
+## 9. Latihan (opsional)
 
 1. Refactor `nilai.py` dari Topik 1.3 menjadi fungsi: `hitung_status`, `cari_gagal_pertama`, `ringkas`. Tanpa `print` di dalam fungsi logika.
 2. Uji empat kasus batas dalam satu kali jalan.
@@ -273,7 +308,7 @@ Contoh kode di atas tetap wajib diketik dan dijalankan. Latihan besar ini tidak 
 
 ---
 
-## 9. Checklist
+## 10. Checklist
 
 - [ ] Bisa menjelaskan beda parameter dan argument.
 - [ ] Bisa menjelaskan beda `print` dan `return`.
@@ -283,9 +318,13 @@ Contoh kode di atas tetap wajib diketik dan dijalankan. Latihan besar ini tidak 
 
 ---
 
-## 10. Referensi resmi
+## 11. Referensi resmi
 
 - <https://docs.python.org/3/tutorial/controlflow.html#defining-functions>
 - <https://docs.python.org/3/reference/executionmodel.html>
 - <https://docs.python.org/3/library/functions.html#any>
 - <https://docs.python.org/3/glossary.html#term-generator>
+
+---
+
+**Navigasi:** [<< Previous: 1.3 Control flow](../1.3-kontrol-alur/README.md) | [Daftar isi](../../README.md) | [Next: 1.5 Struktur data >>](../1.5-struktur-data/README.md)

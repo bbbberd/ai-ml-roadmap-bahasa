@@ -1,5 +1,7 @@
 # Topik 1.2: Names, objects, references, dan mutability
 
+**Navigasi:** [<< Previous: 1.1 Pendahuluan](../1.1-pendahuluan/README.md) | [Daftar isi](../../README.md) | [Next: 1.3 Control flow >>](../1.3-kontrol-alur/README.md)
+
 **Tujuan:** bisa menjawab dengan yakin, "kalau saya menulis `b = a`, apakah `a` dan `b` menunjuk data yang sama?", dan tahu kapan jawabannya menyebabkan bug.
 
 **Prasyarat:** Topik 1.1.
@@ -303,3 +305,7 @@ Hint: `id()` yang penting hanya sama atau beda. Langkah 4 mengubah object di dal
 - Struktur data dan dict: <https://docs.python.org/3/tutorial/datastructures.html>
 - Modul copy: <https://docs.python.org/3/library/copy.html>
 - `id()`: <https://docs.python.org/3/library/functions.html#id>
+
+---
+
+**Navigasi:** [<< Previous: 1.1 Pendahuluan](../1.1-pendahuluan/README.md) | [Daftar isi](../../README.md) | [Next: 1.3 Control flow >>](../1.3-kontrol-alur/README.md)

@@ -1,5 +1,7 @@
 # Topik 1.5: Struktur data
 
+**Navigasi:** [<< Previous: 1.4 Functions](../1.4-fungsi/README.md) | [Daftar isi](../../README.md) | [Next: 1.6 Error handling >>](../1.6-error-handling/README.md)
+
 **Tujuan:** memilih struktur data yang tepat dan tahu biayanya.
 
 **Prasyarat:** Topik 1.1 sampai 1.4.
@@ -667,3 +669,7 @@ Semua latihan bersifat opsional, tanpa deadline, tanpa gating. Contoh kode di at
 - Dict: <https://docs.python.org/3/library/stdtypes.html#mapping-types-dict>
 - Time complexity: <https://wiki.python.org/moin/TimeComplexity>
 - Hashable: <https://docs.python.org/3/glossary.html#term-hashable>
+
+---
+
+**Navigasi:** [<< Previous: 1.4 Functions](../1.4-fungsi/README.md) | [Daftar isi](../../README.md) | [Next: 1.6 Error handling >>](../1.6-error-handling/README.md)

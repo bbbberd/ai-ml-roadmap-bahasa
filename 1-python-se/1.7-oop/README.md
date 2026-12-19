@@ -1,5 +1,7 @@
 # Topik 1.7: OOP (Object-Oriented Programming)
 
+**Navigasi:** [<< Previous: 1.6 Error handling](../1.6-error-handling/README.md) | [Daftar isi](../../README.md) | [Next: 1.8 Testing >>](../1.8-testing/README.md)
+
 **Tujuan:** membungkus data dan perilaku dalam class, memilih inheritance atau composition, dan membuat object yang bekerja dengan operator Python.
 
 **Prasyarat:** Topik 1.1 sampai 1.6.
@@ -809,3 +811,7 @@ Tidak perlu dikumpulkan.
 - Custom exception: <https://docs.python.org/3/tutorial/errors.html#user-defined-exceptions>
 - Duck typing: <https://docs.python.org/3/glossary.html#term-duck-typing>
 - `isinstance`: <https://docs.python.org/3/library/functions.html#isinstance>
+
+---
+
+**Navigasi:** [<< Previous: 1.6 Error handling](../1.6-error-handling/README.md) | [Daftar isi](../../README.md) | [Next: 1.8 Testing >>](../1.8-testing/README.md)

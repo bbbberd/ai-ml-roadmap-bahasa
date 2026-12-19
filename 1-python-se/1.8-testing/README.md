@@ -1,11 +1,13 @@
 # Topik 1.8: Testing dengan `assert` dan `unittest`
 
+**Navigasi:** [<< Previous: 1.7 OOP](../1.7-oop/README.md) | [Daftar isi](../../README.md) | [Next: 1.9 Git workflow >>](../1.9-git-workflow/README.md)
+
 **Tujuan:** menulis test otomatis yang cepat, isolated, dan bisa dipercaya.
 
 **Prasyarat:** Topik 1.1 sampai 1.7.
 **Kode:** [`kalkulator.py`](./kalkulator.py), [`test_kalkulator.py`](./test_kalkulator.py), [`latihan/`](./latihan/)
 
-Materi ini memakai `unittest` bawaan Python. `pip` dan `venv` baru dibahas di 1.10, jadi belum perlu install apa pun. Setelah environment siap, pytest bisa dipakai sebagai alternatif yang lebih ringkas.
+Materi ini memakai `unittest` bawaan Python. `pip` dan `venv` baru dibahas di 1.11, jadi belum perlu install apa pun. Setelah environment siap, pytest bisa dipakai sebagai alternatif yang lebih ringkas.
 
 Git workflow tidak dibahas di sini. Topik itu menjadi 1.9.
 
@@ -244,7 +246,7 @@ Ran 18 tests in 0.001s
 OK
 ```
 
-Topik package dan `__init__.py` dibahas di 1.10.
+Topik package dan `__init__.py` dibahas di 1.11.
 
 ---
 
@@ -568,9 +570,42 @@ Prioritas: test untuk logika penting, perhitungan, validasi input, dan bug yang 
 | `assert` untuk validasi production | hilang saat `python -O` | `raise ValueError` |
 | Satu test terlalu besar | sulit tahu penyebab gagal | pecah per perilaku |
 
+## 13. Ringkasan
+
+| Kebutuhan | Pakai | Catatan |
+|---|---|---|
+| Cek cepat saat develop | `assert` | hilang di `python -O`, bukan untuk validasi input |
+| Uji satu perilaku | satu method `test_` | satu alasan utama untuk gagal |
+| Siapkan state tiap test | `setUp` | object baru, test tidak berbagi state |
+| Bandingkan nilai | `assertEqual` | pesan gagal lebih jelas dari `assert` |
+| Uji error | `assertRaises` | pastikan jenis exception yang benar |
+| Cek keanggotaan | `assertIn` | lebih jelas dari `assertTrue(x in y)` |
+| Jalankan test utama | `python3 -m unittest -v` | dijalankan dari folder test |
+| Jalankan test latihan | `python3 -m unittest discover -s latihan -v` | discover otomatis |
+| Hindari test flaky | deterministic + isolation | tanpa waktu asli, random tanpa seed, network |
+| Cakupan kasus | happy path, boundary, error | coverage tinggi bukan jaminan benar |
+
+Glossary singkat:
+
+| Istilah | Arti |
+|---|---|
+| **Assertion** | Pernyataan yang harus benar, kalau salah test gagal |
+| **Test case** | Satu skenario yang diuji |
+| **Test suite** | Kumpulan test |
+| **Fixture** | Persiapan state sebelum test |
+| **Regression** | Bug lama yang muncul lagi setelah perubahan |
+| **Deterministic** | Input sama menghasilkan hasil sama |
+| **Isolation** | Test tidak bergantung pada test lain |
+| **Flaky** | Hasil berubah tanpa perubahan kode |
+| **Coverage** | Persentase baris kode yang dieksekusi test |
+
+Test yang tidak bisa gagal bukan tes.
+
 ---
 
-## 13. Latihan (opsional)
+---
+
+## 14. Latihan (opsional)
 
 **Wajib:** ketik dan jalankan `kalkulator.py`, `test_kalkulator.py`, `dompet.py`, dan `test_dompet.py`.
 
@@ -606,7 +641,7 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 14. Checklist
+## 15. Checklist
 
 - [ ] Bisa menjelaskan kenapa test otomatis lebih baik dari cek manual.
 - [ ] Bisa menjelaskan apa itu assertion.
@@ -623,10 +658,14 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 15. Referensi resmi
+## 16. Referensi resmi
 
 - `unittest`: <https://docs.python.org/3/library/unittest.html>
 - `assert` statement: <https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement>
 - `unittest.mock` nanti: <https://docs.python.org/3/library/unittest.mock.html>
 - pytest, setelah environment siap: <https://docs.pytest.org/>
 - coverage.py, nanti: <https://coverage.readthedocs.io/>
+
+---
+
+**Navigasi:** [<< Previous: 1.7 OOP](../1.7-oop/README.md) | [Daftar isi](../../README.md) | [Next: 1.9 Git workflow >>](../1.9-git-workflow/README.md)

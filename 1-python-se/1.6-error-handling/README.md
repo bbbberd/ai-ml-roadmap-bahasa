@@ -1,5 +1,7 @@
 # Topik 1.6: Error handling
 
+**Navigasi:** [<< Previous: 1.5 Struktur data](../1.5-struktur-data/README.md) | [Daftar isi](../../README.md) | [Next: 1.7 OOP >>](../1.7-oop/README.md)
+
 **Tujuan:** program bisa gagal dengan pesan yang jelas, dan kamu bisa membaca serta menangani error tanpa menyembunyikannya.
 
 **Prasyarat:** Topik 1.1 sampai 1.5.
@@ -361,9 +363,40 @@ Aturan praktis: `try` untuk hal yang memang bisa gagal, bukan untuk mengatur alu
 
 Custom exception class butuh OOP, jadi dibahas di **1.7**. Untuk sekarang, `ValueError`, `TypeError`, dan `RuntimeError` sudah cukup.
 
+## 9. Ringkasan
+
+| Situasi | Respons | Alasan |
+|---|---|---|
+| Operasi bisa gagal | `try` + `except` spesifik | pulihkan atau beri pesan jelas |
+| Validasi nilai user | `raise ValueError` | `assert` hilang saat `python -O` |
+| Cek dulu baru aksi | LBYL | cukup untuk kasus sederhana |
+| Coba dulu, tangani gagal | EAFP | lebih umum di Python, aman dengan concurrency |
+| Jalankan kode saat sukses | `else` | tidak jalan kalau ada exception |
+| Bersihkan resource | `finally` | selalu jalan, jangan taruh `return` di sini |
+| Teruskan error asli | `raise` tanpa argumen | re-raise tanpa kehilangan traceback |
+| Tambah konteks error | `raise X from e` | exception chaining |
+| Baca error | baris terakhir traceback | lalu naik ke frame pemanggil |
+| `SyntaxError` | perbaiki teks | tidak bisa ditangkap `try` |
+
+Glossary singkat:
+
+| Istilah | Arti |
+|---|---|
+| **Exception** | Object yang dilempar saat ada masalah |
+| **Raise** | Melempar exception |
+| **Catch** | Menangkap exception dengan `except` |
+| **Traceback** | Foto call stack saat error: file, baris, dan fungsi |
+| **Unwind** | Proses keluar dari frame saat exception naik mencari handler |
+| **Chaining** | Menyimpan exception asli sebagai `__cause__` |
+| **Handler** | Blok `except` yang menangani jenis exception tertentu |
+
+Aturan urutan: handler spesifik dulu, yang umum belakangan. `except Exception` tidak menangkap `KeyboardInterrupt` dan `SystemExit`.
+
 ---
 
-## 9. Latihan (opsional)
+---
+
+## 10. Latihan (opsional)
 
 **Wajib:** ketik dan jalankan ketujuh contoh di atas.
 
@@ -380,7 +413,7 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 10. Checklist
+## 11. Checklist
 
 - [ ] Bisa membaca traceback dari baris terakhir.
 - [ ] Bisa membedakan `SyntaxError` dan runtime error.
@@ -392,9 +425,13 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 11. Referensi resmi
+## 12. Referensi resmi
 
 - Error dan exception: <https://docs.python.org/3/tutorial/errors.html>
 - Daftar exception: <https://docs.python.org/3/library/exceptions.html>
 - Execution model, exceptions: <https://docs.python.org/3/reference/executionmodel.html#exceptions>
 - EAFP: <https://docs.python.org/3/glossary.html#term-EAFP>
+
+---
+
+**Navigasi:** [<< Previous: 1.5 Struktur data](../1.5-struktur-data/README.md) | [Daftar isi](../../README.md) | [Next: 1.7 OOP >>](../1.7-oop/README.md)

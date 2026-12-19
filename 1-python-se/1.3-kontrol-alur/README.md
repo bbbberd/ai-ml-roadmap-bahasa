@@ -1,5 +1,7 @@
 # Topik 1.3: Control flow
 
+**Navigasi:** [<< Previous: 1.2 Names & objects](../1.2-variabel/README.md) | [Daftar isi](../../README.md) | [Next: 1.4 Functions >>](../1.4-fungsi/README.md)
+
 **Tujuan:** program bisa memilih (`if`) dan mengulang (`for`, `while`).
 
 **Prasyarat:** Topik 1.1, 1.2.
@@ -156,9 +158,40 @@ lulus = [n for n, v in siswa if v is not None and v >= 60]
 - Keluar lebih awal (`break`, `any`, `all`) menghemat kerja.
 - Ukur, jangan menebak. Nanti pakai `time.perf_counter()`.
 
+## 7. Ringkasan
+
+| Kebutuhan | Pilih | Alasan |
+|---|---|---|
+| Ulang semua item | `for x in data` | paling jelas, tanpa indeks manual |
+| Butuh nomor urut | `enumerate(data, start=1)` | hasil pasangan `(nomor, item)` |
+| Butuh indeks | `range(len(data))` | hanya kalau indeks dipakai, rawan `off-by-one` |
+| Dua list berjalan bersamaan | `zip(a, b)` | berhenti di list terpendek |
+| Jumlah putaran tidak diketahui | `while` | wajib ada yang mengubah kondisi atau `break` |
+| Cek ketiadaan nilai | `x is None` | `0` adalah nilai sah, bukan kosong |
+| Ada satu yang memenuhi | `any(...)` | berhenti di temuan pertama |
+| Semua harus memenuhi | `all(...)` | berhenti di kegagalan pertama |
+| Bentuk list baru dari loop | list comprehension | ringkas, tapi ada biaya memory |
+| Keluar lebih awal | `break` | hemat kerja, hanya keluar dari loop terdalam |
+
+Glossary singkat:
+
+| Istilah | Arti |
+|---|---|
+| **Truthiness** | Penilaian nilai sebagai True atau False saat dipakai sebagai kondisi |
+| **Falsy** | `False`, `None`, `0`, `0.0`, `""`, `[]`, `{}`, `set()` |
+| **Truthy** | Semua nilai yang tidak termasuk falsy |
+| **Short-circuit** | `and` / `or` berhenti begitu hasil akhirnya pasti |
+| **Lazy** | Nilai dibuat saat dibutuhkan, bukan semuanya di awal |
+| **Off-by-one** | Salah index satu langkah karena lupa bahwa `range(a, b)` eksklusif di `b` |
+| **Nested loop** | Loop di dalam loop, biayanya `n x m` |
+
+Yang belum dibahas detail di topik ini: comprehension lanjutan, `match`, dan iterasi async. Muncul saat dibutuhkan.
+
 ---
 
-## 7. Latihan (opsional)
+---
+
+## 8. Latihan (opsional)
 
 Soal lengkap ada di riwayat sesi. Ringkasnya:
 
@@ -170,7 +203,7 @@ Kalau ingin berlatih sendiri, cukup tulis ulang contoh di atas lalu ubah datanya
 
 ---
 
-## 8. Checklist
+## 9. Checklist
 
 - [ ] Bisa menjelaskan hasil `range(1, 5)` dan alasannya.
 - [ ] Bisa menjelaskan kenapa `if nilai:` berbahaya.
@@ -179,8 +212,12 @@ Kalau ingin berlatih sendiri, cukup tulis ulang contoh di atas lalu ubah datanya
 
 ---
 
-## 9. Referensi resmi
+## 10. Referensi resmi
 
 - <https://docs.python.org/3/tutorial/controlflow.html>
 - <https://docs.python.org/3/library/functions.html#enumerate>
 - <https://docs.python.org/3/library/stdtypes.html#range>
+
+---
+
+**Navigasi:** [<< Previous: 1.2 Names & objects](../1.2-variabel/README.md) | [Daftar isi](../../README.md) | [Next: 1.4 Functions >>](../1.4-fungsi/README.md)

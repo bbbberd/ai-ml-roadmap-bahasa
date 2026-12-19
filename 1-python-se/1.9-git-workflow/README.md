@@ -1,12 +1,14 @@
 # Topik 1.9: Git workflow
 
+**Navigasi:** [<< Previous: 1.8 Testing](../1.8-testing/README.md) | [Daftar isi](../../README.md) | [Next: 1.10 Command line & environment >>](../1.10-command-line/README.md)
+
 **Tujuan:** memakai Git sebagai alat kerja harian, bukan hanya `git add` dan `git commit` tanpa arah.
 
 **Prasyarat:** Topik 1.8 Testing.
 **Latihan:** repo scratch, bukan repo utama.
 **Batas:** Git workflow lokal dan dasar remote. CI/CD bukan di sini.
 
-Testing ada di 1.8. Git workflow ada di 1.9. Command line & environment menjadi 1.10.
+Testing ada di 1.8. Git workflow ada di 1.9. Command line & environment menjadi 1.10. Venv, pip, packaging menjadi 1.11.
 
 ---
 
@@ -717,9 +719,49 @@ Kalau kamu membuat commit di keadaan ini, commit itu tidak terikat ke branch. Bu
 git switch -c percobaan
 ```
 
+## 14. Ringkasan
+
+| Kebutuhan | Perintah | Catatan |
+|---|---|---|
+| Lihat posisi perubahan | `git status` | untracked, modified, staged |
+| Lihat detail belum staged | `git diff` | perubahan di working directory |
+| Lihat detail staged | `git diff --staged` | yang akan masuk commit |
+| Pilih perubahan | `git add <file>` | pindah ke staging area |
+| Simpan snapshot | `git commit -m "..."` | satu perubahan logis per commit |
+| Buang edit belum di-commit | `git restore <file>` | perubahan hilang permanen |
+| Keluarkan dari staging | `git restore --staged <file>` | file tetap berubah di working directory |
+| Perbaiki pesan commit terakhir | `git commit --amend` | hanya untuk commit lokal |
+| Batalkan commit terakhir | `git reset --soft HEAD~1` | advanced, lokal saja |
+| Simpan sementara | `git stash` | ambil lagi nanti |
+| Buat dan pindah branch | `git switch -c nama` | branch baru dari commit aktif |
+| Pindah branch | `git switch nama` | pastikan working directory bersih |
+| Lihat branch | `git branch` | tanda `*` menandakan branch aktif |
+| Gabung branch | `git merge nama` | fast-forward atau three-way |
+| Lihat history | `git log --oneline --graph` | tambah `--decorate` untuk nama branch |
+| Abaikan file | `.gitignore` | venv, cache, artefak build |
+| Kirim ke remote | `git push` | jangan force push di branch bersama |
+
+Glossary singkat:
+
+| Istilah | Arti |
+|---|---|
+| **Working directory** | File yang sedang kamu edit di disk |
+| **Staging area** | Daftar perubahan yang dipilih untuk commit berikutnya |
+| **Commit** | Snapshot perubahan dengan pesan dan identitas penulis |
+| **HEAD** | Penunjuk ke commit yang sedang aktif |
+| **Branch** | Pointer yang bisa bergerak ke commit |
+| **Fast-forward** | Merge yang hanya memajukan pointer, tanpa merge commit |
+| **Three-way merge** | Merge yang membuat merge commit karena kedua branch punya commit baru |
+| **Conflict** | Dua sisi mengubah bagian yang sama sehingga Git tidak bisa memilih otomatis |
+| **Atomic commit** | Satu commit berisi satu perubahan logis |
+
+Tiga area: working directory -> staging area -> repository. `git add` memilih, `git commit` menyimpan.
+
 ---
 
-## 14. Latihan (opsional)
+---
+
+## 15. Latihan (opsional)
 
 **Wajib:** praktikkan alur harian di repo scratch, bukan di repo utama.
 
@@ -759,7 +801,7 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 15. Checklist
+## 16. Checklist
 
 - [ ] Bisa menjelaskan working directory, staging area, dan repository.
 - [ ] Bisa membaca `git status` dan `git diff`.
@@ -776,7 +818,7 @@ Tidak perlu dikumpulkan.
 
 ---
 
-## 16. Referensi resmi
+## 17. Referensi resmi
 
 - Git documentation: <https://git-scm.com/doc>
 - Pro Git book: <https://git-scm.com/book/en/v2>
@@ -785,4 +827,8 @@ Tidak perlu dikumpulkan.
 
 ---
 
-Topik berikutnya: **1.10 Command line & environment**.
+Topik berikutnya: **[1.10 Command line & environment](../1.10-command-line/README.md)**.
+
+---
+
+**Navigasi:** [<< Previous: 1.8 Testing](../1.8-testing/README.md) | [Daftar isi](../../README.md) | [Next: 1.10 Command line & environment >>](../1.10-command-line/README.md)
